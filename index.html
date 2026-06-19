@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЕвроПроект</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+    .form-control.bg-dark::placeholder {
+        color: #ced4da !important;
+        opacity: 1;
+    }
+</style>
+</head>
+<body class="bg-dark text-white">
+
+    <!-- Меню -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-warning sticky-top">
+    <div class="container">
+        <a class="navbar-brand text-warning fw-bold fs-3" href="#">Европроект Групп</a>
+        <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link text-white-50" href="#about">О нас</a></li>
+                <li class="nav-item"><a class="nav-link text-white-50" href="#advantages">Преимущества</a></li>
+                <li class="nav-item"><a class="nav-link text-white-50" href="#services">Услуги</a></li>
+                <li class="nav-item"><a class="nav-link text-white-50" href="#prices">Прайс-лист</a></li>
+                <li class="nav-item"><a class="nav-link text-white-50" href="#reviews">Отзывы</a></li>
+                <li class="nav-item"><a class="nav-link text-white-50" href="#contacts">Контакты</a></li>
+                <li class="nav-item">
+    <a class="btn btn-warning btn-lg px-2 py-1 rounded-pill fw-bold text-dark" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Войти</a>
+</li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <!-- Герой блок -->
+<section class="hero-section py-5 text-center vh-100 d-flex align-items-center" 
+         style="background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://pics.rbc.ru/v2_companies_s3/resized/960xH/media/company_press_release_image/915a6cf2-a668-4ae8-9d88-cb9a48a2c0ce.jpg') center/cover no-repeat;">
+    <div class="container">
+        <h1 class="display-1 fw-bold text-white">
+            Европроект<br>
+            <span class="text-warning">Групп</span>
+        </h1>
+        <p class="lead fs-2 mt-3 text-white">Энергия партнерства</p>
+        <div class="mt-4 d-flex gap-3 justify-content-center flex-wrap">
+            <a href="#order" class="btn btn-warning btn-lg px-5 py-3 rounded-pill fw-bold text-white">Заказать продукцию</a>
+            <a href="#contacts" class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill fw-bold">Связаться с нами</a>
+        </div>
+    </div>
+</section>
+
+    <!-- О нас -->
+    <section id="about" class="py-5 bg-dark">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="text-warning display-5 fw-bold mb-3">О компании<br>Европроект Групп</h2>
+                    <p class="fs-5 text-white-50">Клиент – наш главный герой! Мы используем все инновации, всю свою энергию и интеллект, чтобы быть ближе к рынку и, в конечном счете, к покупателю</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="row g-4">
+                        <div class="col-12">
+                            <div class="border border-warning rounded-3 p-4 shadow-sm text-center bg-dark bg-opacity-50">
+                                <h3 class="text-warning display-4 fw-bold">28 лет</h3>
+                                <p class="mb-0 fs-5 text-white-50">успешной работы</p>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="border border-warning rounded-3 p-4 shadow-sm text-center bg-dark bg-opacity-50">
+                                <h3 class="text-warning display-4 fw-bold">140 тыс.</h3>
+                                <p class="mb-0 fs-5 text-white-50">товарных позиций</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section id="advantages" class="py-5" style="background: linear-gradient(180deg, #1a1a1a 0%, #0d0d0d 100%);">
+        <div class="container">
+            <h2 class="text-warning display-5 fw-bold text-center mb-5">Наши преимущества</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-3 text-center p-4 bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <div class="rounded-circle bg-warning bg-opacity-10 d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; color: #ff9800; font-size: 1.5rem; font-weight: 700;">1</div>
+                            <h5 class="card-title text-warning fs-5">Сеть розничных магазинов</h5>
+                            <p class="card-text text-white-50">Более 200 партнеров национальной розничной сети, фирменных магазинов Кузов Маркет</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4 mt-lg-5">
+                    <div class="card h-100 shadow-lg border-0 rounded-3 text-center p-4 bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <div class="rounded-circle bg-warning bg-opacity-10 d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; color: #ff9800; font-size: 1.5rem; font-weight: 700;">2</div>
+                            <h5 class="card-title text-warning fs-5">Широкая география покрытия</h5>
+                            <p class="card-text text-white-50">26 филиалов по России, представительства в Беларуси, Казахстане, Украине, Грузии и Армении</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-3 text-center p-4 bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <div class="rounded-circle bg-warning bg-opacity-10 d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; color: #ff9800; font-size: 1.5rem; font-weight: 700;">3</div>
+                            <h5 class="card-title text-warning fs-5">Регулярные поставки</h5>
+                            <p class="card-text text-white-50">Регулярные поставки от европейских производителей. Проверенное качество и инновационные технологии</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4 mt-lg-5">
+                    <div class="card h-100 shadow-lg border-0 rounded-3 text-center p-4 bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <div class="rounded-circle bg-warning bg-opacity-10 d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; color: #ff9800; font-size: 1.5rem; font-weight: 700;">4</div>
+                            <h5 class="card-title text-warning fs-5">Обучение и развитие</h5>
+                            <p class="card-text text-white-50">5 учебных центров. Регулярное обучение технологов и колористов по новым материалам</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-lg border-0 rounded-3 text-center p-4 bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <div class="rounded-circle bg-warning bg-opacity-10 d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; color: #ff9800; font-size: 1.5rem; font-weight: 700;">5</div>
+                            <h5 class="card-title text-warning fs-5">Гибкость</h5>
+                            <p class="card-text text-white-50">Индивидуальный подход к каждому клиенту. Клиентоориентированность и позитивный настрой</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-sm-6 col-lg-4 mt-lg-5">
+                    <div class="card h-100 shadow-lg border-0 rounded-3 text-center p-4 bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                        <div class="card-body d-flex flex-column align-items-center">
+                            <div class="rounded-circle bg-warning bg-opacity-10 d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px; color: #ff9800; font-size: 1.5rem; font-weight: 700;">6</div>
+                            <h5 class="card-title text-warning fs-5">Продукция высокого качества</h5>
+                            <p class="card-text text-white-50">Мы ценим возможность поставлять на российский рынок качественную продукцию и современные технологии</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" class="py-5 bg-dark">
+    <div class="container">
+        <h2 class="text-warning display-5 fw-bold text-center mb-5">Наши услуги</h2>
+        <div class="row g-4">
+            <div class="col-sm-6 col-lg-4">
+                <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                    <div class="bg-secondary bg-opacity-10" style="height: 200px; background-image: url('https://i.pinimg.com/736x/0d/06/4b/0d064bfb6384097b9c3ca77baa256644.jpg'); background-size: cover; background-position: center;"></div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title text-warning fw-bold fs-5">Профессиональная колеровка</h5>
+                        <p class="card-text flex-grow-1 text-white-50">Когда цвет имеет значение! АРТ индустрия предлагает колеровку по каталогам RAL, NCS, CS, WCP, Pantone С, Sherwin Williams, Benjamin Moore и др</p>
+                        <a href="#order" class="btn btn-warning text-dark rounded-pill px-4 align-self-start fw-bold">Заказать</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                    <div class="bg-secondary bg-opacity-10" style="height: 200px; background-image: url('https://avatars.mds.yandex.net/i?id=8ec17a0471b2f205be8a15daf78d4566_sr-8561284-images-thumbs&n=13'); background-size: cover; background-position: center;"></div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title text-warning fw-bold fs-5">Подбор цвета и технологии</h5>
+                        <p class="card-text flex-grow-1 text-white-50">Наши колористы подберут для Вас эмали, морилки, патины, спецэффекты, технологию</p>
+                        <a href="#order" class="btn btn-warning text-dark rounded-pill px-4 align-self-start fw-bold">Заказать</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-sm-6 col-lg-4">
+                <div class="card h-100 shadow-lg border-0 rounded-4 overflow-hidden bg-dark bg-opacity-75 border border-warning border-opacity-25">
+                    <div class="bg-secondary bg-opacity-10" style="height: 200px; background-image: url('https://avatars.mds.yandex.net/i?id=616d80a193708868c3359140e00eb5486baf6de1-13595317-images-thumbs&n=13'); background-size: cover; background-position: center;"></div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="card-title text-warning fw-bold fs-5">Технологическая поддержка</h5>
+                        <p class="card-text flex-grow-1 text-white-50">Наши специалисты осуществляют технологическую поддержку по всем направлениям и материалам</p>
+                        <a href="#order" class="btn btn-warning text-dark rounded-pill px-4 align-self-start fw-bold">Заказать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Прайс-лист -->
+<section id="prices" class="py-5 bg-dark">
+    <div class="container">
+        <h2 class="text-warning display-5 fw-bold text-center mb-5">Прайс-лист</h2>
+        <div class="table-responsive">
+            <table class="table table-dark table-hover shadow-sm border border-warning border-opacity-25">
+                <thead class="bg-warning bg-opacity-25">
+                    <tr>
+                        <th class="py-3 px-3 text-white border-bottom border-warning border-opacity-25">Услуга / Товар</th>
+                        <th class="py-3 px-3 text-white d-none d-sm-table-cell border-bottom border-warning border-opacity-25">Описание</th>
+                        <th class="py-3 px-3 text-white border-bottom border-warning border-opacity-25">Цена</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Абразивные материалы</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Круги различных диаметров и зернистости</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 5 600 ₽/шт</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Материалы для покраски</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Различные лаки, краски для авто и аэрозоли</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 8 000 ₽/л</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Вклейка стекол</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Герметик для авто</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 25 000 ₽/шт</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Маскирующие материалы</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Валики, малярные ленты, скотч</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 60 ₽/шт</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Автохимия и автокосметика</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Антигравийные и антикоррозионные покрытия</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 390 ₽/л</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Оборудование</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Подъемники, нагреватели, окрасочные камеры</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 210 ₽/шт</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Полировка детейлинг</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Вспомогательные материалы, пасты</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 100 ₽/кг</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Средства индивидуальной защиты</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Комбинезоны, маски, перчатки</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 1 155 ₽/шт</td>
+                    </tr>
+                    <tr>
+                        <td class="py-3 px-3 fw-bold text-white">Ремонт пластика</td>
+                        <td class="py-3 px-3 d-none d-sm-table-cell text-white-50">Паяльники и прутки</td>
+                        <td class="py-3 px-3 text-warning fw-bold">от 400 ₽/шт</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</section>
+
+    <!-- Форма -->
+    <section id="order" class="py-5" style="background: linear-gradient(135deg, #1a1a1a 0%, #0d0d0d 100%);">
+        <div class="container">
+            <h2 class="text-warning display-5 fw-bold text-center mb-5">Оформить заказ</h2>
+            <form class="bg-dark bg-opacity-75 p-4 p-md-5 rounded-4 shadow-lg border border-warning border-opacity-25 mx-auto" style="max-width: 700px;" id="orderForm">
+                <div class="row g-3">
+                    <div class="col-12 col-lg-6">
+                        <label for="name" class="form-label fw-bold text-warning">Ваше имя *</label>
+                        <input type="text" class="form-control bg-dark text-white border-warning border-opacity-25" id="name" name="name" required placeholder="Иванов Иван Иванович">
+                    </div>
+                    <div class="col-12 col-lg-6">
+                        <label for="phone" class="form-label fw-bold text-warning">Телефон *</label>
+                        <input type="tel" class="form-control bg-dark text-white border-warning border-opacity-25" id="phone" name="phone" required placeholder="8 905 940-70-85">
+                    </div>
+                </div>
+                <div class="mt-3">
+                    <label for="email" class="form-label fw-bold text-warning">Email</label>
+                    <input type="email" class="form-control bg-dark text-white border-warning border-opacity-25" id="email" name="email" placeholder="example@mail.ru">
+                </div>
+                <div class="mt-3">
+                    <label for="service" class="form-label fw-bold text-warning">Выберите услугу/товар</label>
+                    <select class="form-select bg-dark text-white border-warning border-opacity-25" id="service" name="service">
+                        <option value="abrasive">Абразивные материалы</option>
+                        <option value="paint">Материалы для покраски</option>
+                        <option value="glass">Вклейка стекол</option>
+                        <option value="masking">Маскирующие материалы</option>
+                        <option value="chemicals">Автохимия и автокосметика</option>
+                        <option value="equipment">Оборудование</option>
+                        <option value="polishing">Полировка детейлинг</option>
+                        <option value="protection">Средства индивидуальной защиты</option>
+                        <option value="plastic">Ремонт пластика</option>
+                    </select>
+                </div>
+                <div class="mt-3">
+                    <label for="quantity" class="form-label fw-bold text-warning">Количество / Объем</label>
+                    <input type="text" class="form-control bg-dark text-white border-warning border-opacity-25" id="quantity" name="quantity" placeholder="Например: 100 кг, 50 листов и т.д.">
+                </div>
+                <div class="mt-3">
+                    <label for="message" class="form-label fw-bold text-warning">Дополнительная информация</label>
+                    <textarea class="form-control bg-dark text-white border-warning border-opacity-25" id="message" name="message" rows="4" placeholder="Опишите ваш заказ, укажите особые требования, сроки и т.д."></textarea>
+                </div>
+                <div class="form-check mt-3">
+                    <input class="form-check-input bg-dark border-warning" type="checkbox" id="orderPolicy" name="policy" required>
+                    <label class="form-check-label text-white-50" for="orderPolicy">
+                        Я согласен с <a href="#" class="text-warning fw-bold">политикой конфиденциальности</a> и даю согласие на обработку персональных данных *
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-warning text-dark w-100 py-3 mt-3 rounded-pill fw-bold">Отправить заявку</button>
+            </form>
+        </div>
+    </section>
+
+   <!-- Отзывы -->
+<section id="reviews" class="py-5 bg-dark">
+    <div class="container">
+        <h2 class="text-warning display-5 fw-bold text-center mb-5">Отзывы клиентов</h2>
+        <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="0" class="active bg-warning" aria-current="true"></button>
+                <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="1" class="bg-warning"></button>
+                <button type="button" data-bs-target="#reviewsCarousel" data-bs-slide-to="2" class="bg-warning"></button>
+            </div>
+            
+            <div class="carousel-inner">
+                <!-- Отзыв 1 -->
+                <div class="carousel-item active">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="card bg-dark border-warning border-opacity-25 text-center p-4">
+                                <img src="https://avatars.mds.yandex.net/i?id=82a8e5f2ad82e2651529a8315baa6391b097355c-8129946-images-thumbs&n=13" class="rounded-circle mx-auto mb-3" alt="Алексей" width="80" height="80">
+                                <h5 class="text-warning">Алексей Смирнов</h5>
+                                <p class="text-white-50 small">Автосервис "Профи-Авто", г. Москва</p>
+                                <p class="text-white">"Отличная компания! Быстро подобрали цвет, качество краски на высоте. Рекомендую!"</p>
+                                <div class="text-warning">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Отзыв 2 -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="card bg-dark border-warning border-opacity-25 text-center p-4">
+                                <img src="https://avatars.mds.yandex.net/get-shedevrum/11509417/img_957edb7c35f511efa4dd36cc9167682e/orig" class="rounded-circle mx-auto mb-3" alt="Екатерина" width="80" height="80">
+                                <h5 class="text-warning">Екатерина Волкова</h5>
+                                <p class="text-white-50 small">ГК "СтройИндустрия", г. Санкт-Петербург</p>
+                                <p class="text-white">"Заказывали оборудование для покрасочной камеры. Всё привезли вовремя, помогли с настройкой. Спасибо!"</p>
+                                <div class="text-warning">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Отзыв 3 -->
+                <div class="carousel-item">
+                    <div class="row justify-content-center">
+                        <div class="col-lg-8">
+                            <div class="card bg-dark border-warning border-opacity-25 text-center p-4">
+                                <img src="https://i.pinimg.com/originals/c7/9a/37/c79a37e13ef14be556b51143bcbb1b01.jpg?nii=t" class="rounded-circle mx-auto mb-3" alt="Дмитрий" width="80" height="80">
+                                <h5 class="text-warning">Дмитрий Петров</h5>
+                                <p class="text-white-50 small">Сеть магазинов "Кузов Маркет", г. Екатеринбург</p>
+                                <p class="text-white">"Постоянно работаем с этой компанией. Отличные цены, широкий ассортимент, всегда есть в наличии."</p>
+                                <div class="text-warning">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Кнопки влево/вправо -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon bg-warning rounded-circle p-3"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon bg-warning rounded-circle p-3"></span>
+            </button>
+        </div>
+    </div>
+</section>
+
+    <!-- Контакты -->
+    <section id="contacts" class="py-5" style="background: linear-gradient(180deg, #0d0d0d 0%, #1a1a1a 100%);">
+        <div class="container">
+            <h2 class="text-warning display-5 fw-bold text-center mb-5">Контакты</h2>
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <div class="d-flex flex-column gap-4">
+                        <div class="d-flex align-items-start gap-3">
+                            <i class="fas fa-phone text-warning fs-2"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1 text-warning">Телефон</h5>
+                                <p class="mb-0 text-white-50">+7 495 229 42 42</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start gap-3">
+                            <i class="fas fa-envelope text-warning fs-2"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1 text-warning">Email</h5>
+                                <p class="mb-0 text-white-50">info@europroject.ru</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start gap-3">
+                            <i class="fas fa-map-marker-alt text-warning fs-2"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1 text-warning">Адрес</h5>
+                                <p class="mb-0 text-white-50">г. Омск, ул. 4 Транспортная 11/1</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-start gap-3">
+                            <i class="fas fa-clock text-warning fs-2"></i>
+                            <div>
+                                <h5 class="fw-bold mb-1 text-warning">Режим работы</h5>
+                                <p class="mb-0 text-white-50">Пн-Пт: 9:00 - 18:00<br>Сб-Вс: выходные</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="rounded-3 overflow-hidden shadow-lg border border-warning border-opacity-25" style="min-height: 350px; height: 100%;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2291.186445780195!2d73.42306467674541!3d54.95229017279835!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x43aafe73fa655735%3A0x5a0f6ac06ef0e077!2z0JXQstGA0L7Qv9GA0L7QtdC60YIg0JPRgNGD0L_Qvw!5e0!3m2!1sru!2sru!4v1715696169095!5m2!1sru!2sru" width="100%" height="100%" style="border:0; min-height: 350px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Карта расположения компании Европроект Групп"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+<footer class="bg-dark text-white pt-5 pb-3 border-top border-warning border-opacity-25">
+    <div class="container">
+        <div class="row g-4 pb-4 border-bottom border-secondary">
+            <div class="col-md-4">
+                <h2 class="text-warning">Европроект Групп</h2>
+                <p class="text-warning fs-5">Энергия партнерства</p>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold pb-2 border-bottom border-warning border-2 d-inline-block text-warning">Быстрые ссылки</h5>
+                <ul class="list-unstyled mt-3">
+                    <li class="mb-2"><a href="#about" class="text-white-50 text-decoration-none">О нас</a></li>
+                    <li class="mb-2"><a href="#advantages" class="text-white-50 text-decoration-none">Преимущества</a></li>
+                    <li class="mb-2"><a href="#services" class="text-white-50 text-decoration-none">Услуги</a></li>
+                    <li class="mb-2"><a href="#prices" class="text-white-50 text-decoration-none">Прайс-лист</a></li>
+                    <li class="mb-2"><a href="#contacts" class="text-white-50 text-decoration-none">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4">
+                <h5 class="fw-bold pb-2 border-bottom border-warning border-2 d-inline-block text-warning">Мы в соцсетях</h5>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="https://vk.com" target="_blank" class="btn btn-outline-warning rounded-circle p-0 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                        <i class="fab fa-vk fs-4"></i>
+                    </a>
+                    <a href="https://telegram.org" target="_blank" class="btn btn-outline-warning rounded-circle p-0 d-flex align-items-center justify-content-center" style="width: 50px; height: 50px;">
+                        <i class="fab fa-telegram-plane fs-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center pt-3">
+            <p class="text-white-50 mb-0 small">© 1999 - 2025 - Europroject Group</p>
+        </div>
+    </div>
+</footer>
+
+<!-- Кнопка "Наверх" -->
+<button id="scrollTopBtn" class="btn btn-warning rounded-circle p-3 shadow" 
+        style="position: fixed; bottom: 30px; right: 30px; display: none; width: 60px; height: 60px; font-size: 1.5rem; z-index: 1000; border: none;">
+    <i class="fas fa-arrow-up text-dark"></i>
+</button>
+
+<!-- Кнопка "Заказать звонок" -->
+<button id="callBtn" class="btn btn-warning rounded-circle p-3 shadow" 
+        style="position: fixed; bottom: 100px; right: 30px; width: 60px; height: 60px; font-size: 1.5rem; z-index: 1000; border: none; display: flex; align-items: center; justify-content: center;">
+    <i class="fas fa-phone text-dark"></i>
+</button>
+
+<!-- Модальное окно для заказа звонка -->
+<div class="modal fade" id="callModal" tabindex="-1" aria-labelledby="callModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white border border-warning border-opacity-25">
+            <div class="modal-header border-bottom border-warning border-opacity-25">
+                <h5 class="modal-title text-warning" id="callModalLabel">Заказать звонок</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <form id="callForm" novalidate>
+                    <!-- Имя -->
+                    <div class="mb-3">
+                        <label for="callName" class="form-label fw-bold text-warning">Имя *</label>
+                        <input type="text" class="form-control bg-dark text-white border-warning border-opacity-25" id="callName" 
+                               placeholder="Например: Иван" required pattern="[А-Яа-яЁёA-Za-z\s\-]{2,30}">
+                        <div class="invalid-feedback">Имя должно содержать только буквы (от 2 до 30 символов)</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+
+                    <!-- Фамилия -->
+                    <div class="mb-3">
+                        <label for="callSurname" class="form-label fw-bold text-warning">Фамилия</label>
+                        <input type="text" class="form-control bg-dark text-white border-warning border-opacity-25" id="callSurname" 
+                               placeholder="Например: Иванов" pattern="[А-Яа-яЁёA-Za-z\s\-]{2,30}">
+                        <div class="invalid-feedback">Фамилия должна содержать только буквы (от 2 до 30 символов)</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+
+                    <!-- Телефон -->
+                    <div class="mb-3">
+                        <label for="callPhone" class="form-label fw-bold text-warning">Телефон *</label>
+                        <input type="tel" class="form-control bg-dark text-white border-warning border-opacity-25" id="callPhone" 
+                               placeholder="+7 (999) 999-99-99" required pattern="[\+0-9\(\)\s\-]{10,20}">
+                        <div class="invalid-feedback">Введите номер телефона (только цифры и символы +, -, (, )</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+
+                    <!-- Удобное время (выпадающий список) -->
+                    <div class="mb-3">
+                        <label for="callTime" class="form-label fw-bold text-warning">Удобное время для звонка</label>
+                        <select class="form-select bg-dark text-white border-warning border-opacity-25" id="callTime">
+                            <option value="Любое" selected>В любое время</option>
+                            <option value="10:00 - 12:00">10:00 - 12:00</option>
+                            <option value="12:00 - 14:00">12:00 - 14:00</option>
+                            <option value="14:00 - 16:00">14:00 - 16:00</option>
+                            <option value="16:00 - 18:00">16:00 - 18:00</option>
+                        </select>
+                        <div class="form-text text-white-50">Выберите удобный промежуток времени</div>
+                    </div>
+
+                    <!-- Чекбокс согласие на обработку данных -->
+                    <div class="form-check mb-2">
+                        <input class="form-check-input bg-dark border-warning" type="checkbox" id="callPolicy" required>
+                        <label class="form-check-label text-white-50" for="callPolicy">
+                            Я согласен с <a href="#" class="text-warning fw-bold">политикой конфиденциальности</a> и даю согласие на обработку персональных данных *
+                        </label>
+                        <div class="invalid-feedback">Необходимо дать согласие на обработку данных</div>
+                        <div class="valid-feedback">✔ Согласие получено</div>
+                    </div>
+
+                    <!-- Чекбокс согласие на рассылку -->
+                    <div class="form-check mb-3">
+                        <input class="form-check-input bg-dark border-warning" type="checkbox" id="callSubscribe">
+                        <label class="form-check-label text-white-50" for="callSubscribe">
+                            Согласен получать информацию об акциях, спецпредложениях и новостях компании
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-warning text-dark w-100 py-2 rounded-pill fw-bold">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛЬНОЕ ОКНО ВХОДА -->
+<div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white border border-warning border-opacity-25">
+            <div class="modal-header border-bottom border-warning border-opacity-25">
+                <h5 class="modal-title text-warning" id="loginModalLabel">Вход</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <form id="loginForm" novalidate>
+                    <div class="mb-3">
+                        <label for="loginEmail" class="form-label fw-bold text-warning">Email *</label>
+                        <input type="email" class="form-control bg-dark text-white border-warning border-opacity-25" id="loginEmail" 
+                               placeholder="example@mail.ru" required>
+                        <div class="invalid-feedback">Введите корректный email</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="loginPassword" class="form-label fw-bold text-warning">Пароль *</label>
+                        <input type="password" class="form-control bg-dark text-white border-warning border-opacity-25" id="loginPassword" 
+                               placeholder="Введите пароль" required minlength="6">
+                        <div class="invalid-feedback">Пароль должен содержать минимум 6 символов</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+                    <button type="submit" class="btn btn-warning text-dark w-100 py-2 rounded-pill fw-bold">Войти</button>
+                </form>
+                <div class="text-center mt-3">
+                    <p class="text-white-50">Нет аккаунта? <a href="#" class="text-warning fw-bold" id="goToRegister">Зарегистрируйтесь</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- МОДАЛЬНОЕ ОКНО РЕГИСТРАЦИИ -->
+<div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="registerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content bg-dark text-white border border-warning border-opacity-25">
+            <div class="modal-header border-bottom border-warning border-opacity-25">
+                <h5 class="modal-title text-warning" id="registerModalLabel">Регистрация</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Закрыть"></button>
+            </div>
+            <div class="modal-body">
+                <form id="registerForm" novalidate>
+                    <div class="mb-3">
+                        <label for="regName" class="form-label fw-bold text-warning">Имя *</label>
+                        <input type="text" class="form-control bg-dark text-white border-warning border-opacity-25" id="regName" 
+                               placeholder="Иван" required pattern="[А-Яа-яЁёA-Za-z\s\-]{2,30}">
+                        <div class="invalid-feedback">Имя должно содержать только буквы (от 2 до 30)</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regEmail" class="form-label fw-bold text-warning">Email *</label>
+                        <input type="email" class="form-control bg-dark text-white border-warning border-opacity-25" id="regEmail" 
+                               placeholder="example@mail.ru" required>
+                        <div class="invalid-feedback">Введите корректный email</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPassword" class="form-label fw-bold text-warning">Пароль *</label>
+                        <input type="password" class="form-control bg-dark text-white border-warning border-opacity-25" id="regPassword" 
+                               placeholder="Минимум 6 символов" required minlength="6">
+                        <div class="invalid-feedback">Пароль должен содержать минимум 6 символов</div>
+                        <div class="valid-feedback">✔ Всё верно</div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="regPasswordRepeat" class="form-label fw-bold text-warning">Повторите пароль *</label>
+                        <input type="password" class="form-control bg-dark text-white border-warning border-opacity-25" id="regPasswordRepeat" 
+                               placeholder="Повторите пароль" required>
+                        <div class="invalid-feedback" id="passwordMatchError">Пароли не совпадают</div>
+                        <div class="valid-feedback">✔ Пароли совпадают</div>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input class="form-check-input bg-dark border-warning" type="checkbox" id="regPolicy" required>
+                        <label class="form-check-label text-white-50" for="regPolicy">
+                            Я согласен с <a href="#" class="text-warning fw-bold">политикой конфиденциальности</a> *
+                        </label>
+                        <div class="invalid-feedback">Необходимо дать согласие</div>
+                        <div class="valid-feedback">✔ Согласие получено</div>
+                    </div>
+                    <button type="submit" class="btn btn-warning text-dark w-100 py-2 rounded-pill fw-bold">Зарегистрироваться</button>
+                </form>
+                <div class="text-center mt-3">
+                    <p class="text-white-50">Уже есть аккаунт? <a href="#" class="text-warning fw-bold" id="goToLogin">Войдите</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Получаем кнопку
+    const scrollBtn = document.getElementById('scrollTopBtn');
+
+    // Показываем кнопку, когда прокрутили вниз на 200px
+    window.addEventListener('scroll', function() {
+        if (window.scrollY > 200) {
+            scrollBtn.style.display = 'flex'; // Показываем
+            scrollBtn.style.alignItems = 'center';
+            scrollBtn.style.justifyContent = 'center';
+        } else {
+            scrollBtn.style.display = 'none'; // Скрываем
+        }
+    });
+
+    // При клике — плавно поднимаем наверх
+    scrollBtn.addEventListener('click', function() {
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+
+    (function() {
+        'use strict';
+
+        const form = document.getElementById('callForm');
+
+        // Валидация при отправке
+        form.addEventListener('submit', function(event) {
+            if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+            } else {
+                event.preventDefault();
+                alert('Спасибо! Мы перезвоним вам в ближайшее время.');
+                const modal = bootstrap.Modal.getInstance(document.getElementById('callModal'));
+                modal.hide();
+                form.reset();
+                form.classList.remove('was-validated');
+            }
+            form.classList.add('was-validated');
+        });
+
+        // Кнопка вызова модального окна
+        document.getElementById('callBtn').addEventListener('click', function() {
+            const modal = new bootstrap.Modal(document.getElementById('callModal'));
+            modal.show();
+        });
+
+        // Сброс валидации при закрытии
+        document.getElementById('callModal').addEventListener('hidden.bs.modal', function() {
+            form.classList.remove('was-validated');
+        });
+
+    })();
+
+
+    // Вход и регистрация
+
+    (function() {
+        'use strict';
+
+        // === МОДАЛКА ВХОДА ===
+        const loginForm = document.getElementById('loginForm');
+        if (loginForm) {
+            loginForm.addEventListener('submit', function(event) {
+                if (!loginForm.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                } else {
+                    event.preventDefault();
+                    alert('✅ Добро пожаловать!');
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
+                    if (modal) modal.hide();
+                    loginForm.reset();
+                    loginForm.classList.remove('was-validated');
+                }
+                loginForm.classList.add('was-validated');
+            });
+        }
+
+        // === МОДАЛКА РЕГИСТРАЦИИ ===
+        const registerForm = document.getElementById('registerForm');
+        const regPassword = document.getElementById('regPassword');
+        const regPasswordRepeat = document.getElementById('regPasswordRepeat');
+        const passwordMatchError = document.getElementById('passwordMatchError');
+
+        function checkPasswordMatch() {
+            if (regPassword && regPasswordRepeat) {
+                if (regPassword.value !== regPasswordRepeat.value) {
+                    regPasswordRepeat.setCustomValidity('Пароли не совпадают');
+                    if (passwordMatchError) passwordMatchError.style.display = 'block';
+                } else {
+                    regPasswordRepeat.setCustomValidity('');
+                    if (passwordMatchError) passwordMatchError.style.display = 'none';
+                }
+            }
+        }
+
+        if (regPassword && regPasswordRepeat) {
+            regPassword.addEventListener('input', checkPasswordMatch);
+            regPasswordRepeat.addEventListener('input', checkPasswordMatch);
+        }
+
+        if (registerForm) {
+            registerForm.addEventListener('submit', function(event) {
+                checkPasswordMatch();
+                if (!registerForm.checkValidity()) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                } else {
+                    event.preventDefault();
+                    alert('✅ Регистрация успешна! Теперь вы можете войти.');
+                    const modal = bootstrap.Modal.getInstance(document.getElementById('registerModal'));
+                    if (modal) modal.hide();
+                    registerForm.reset();
+                    registerForm.classList.remove('was-validated');
+                }
+                registerForm.classList.add('was-validated');
+            });
+        }
+
+        // === ПЕРЕКЛЮЧЕНИЕ МЕЖДУ МОДАЛКАМИ ===
+        const goToRegister = document.getElementById('goToRegister');
+        const goToLogin = document.getElementById('goToLogin');
+
+        if (goToRegister) {
+            goToRegister.addEventListener('click', function(e) {
+                e.preventDefault();
+                const loginModal = bootstrap.Modal.getInstance(document.getElementById('loginModal'));
+                if (loginModal) loginModal.hide();
+                const registerModal = new bootstrap.Modal(document.getElementById('registerModal'));
+                registerModal.show();
+            });
+        }
+
+        if (goToLogin) {
+            goToLogin.addEventListener('click', function(e) {
+                e.preventDefault();
+                const registerModal = bootstrap.Modal.getInstance(document.getElementById('registerModal'));
+                if (registerModal) registerModal.hide();
+                const loginModal = new bootstrap.Modal(document.getElementById('loginModal'));
+                loginModal.show();
+            });
+        }
+
+                // === СБРОС ВАЛИДАЦИИ ПРИ ЗАКРЫТИИ ===
+        document.getElementById('loginModal')?.addEventListener('hidden.bs.modal', function() {
+            if (loginForm) loginForm.classList.remove('was-validated');
+        });
+
+        document.getElementById('registerModal')?.addEventListener('hidden.bs.modal', function() {
+            if (registerForm) {
+                registerForm.classList.remove('was-validated');
+                if (regPasswordRepeat) {
+                    regPasswordRepeat.setCustomValidity('');
+                }
+                if (passwordMatchError) {
+                    passwordMatchError.style.display = 'none';
+                }
+            }
+        });
+
+    })();
+
+
+</script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
